@@ -1,0 +1,32 @@
+{
+  "name": "Unity",
+  "version": "2.5.2",
+  "description": "Unity Test Framework for embedded C - PlatformIO compatible",
+  "keywords": ["test", "unittest", "framework"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ThrowTheSwitch/Unity.git"
+  },
+  "authors": [
+    {
+      "name": "Mark VanderVoord",
+      "email": "mark@vandervoord.net",
+      "url": "http://www.throwtheswitch.org"
+    }
+  ],
+  "license": "MIT",
+  "homepage": "http://www.throwtheswitch.org/unity",
+  "frameworks": "*",
+  "platforms": "*",
+  "export": {
+    "include": [
+      "src",
+      "extras"
+    ]
+  },
+  "build": {
+    "includeDir": "src",
+    "srcDir": "src",
+    "extraScript": "platformio-build.py"
+  }
+}

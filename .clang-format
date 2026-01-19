@@ -1,0 +1,25 @@
+---
+# Clang-format configuration for I2C Monitor (embedded C/C++ project)
+BasedOnStyle: LLVM
+IndentWidth: 4
+ColumnLimit: 120
+BreakBeforeBraces: Allman
+AllowShortFunctionsOnASingleLine: Inline
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLoopsOnASingleLine: false
+PointerAlignment: Right
+
+# Readability & Comments
+MaxEmptyLinesToKeep: 2
+ReflowComments: true
+SpaceAfterCStyleCast: true
+
+# Include Organization
+SortIncludes: true
+IncludeBlocks: Regroup
+
+# Consistency for Embedded Code
+IndentCaseLabels: true
+BinPackParameters: false
+SpaceBeforeParens: ControlStatements
+ContinuationIndentWidth: 4
